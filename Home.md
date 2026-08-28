@@ -4,6 +4,17 @@ Welcome to the documentation for **Nextcloud Domain Login Branding**.
 
 This app applies branding only to explicitly enabled exact trusted hostnames. Unconfigured domains continue using the native Nextcloud login page.
 
+## Project snapshot
+
+- Version: **0.7.0**
+- Status: **Beta**
+- Nextcloud: **33**
+- License: **AGPL-3.0**
+- Author: **[IAMPMPKSAMY](https://pmpksamy.com/)**
+- Plugins Hub: **[Domain Login Branding](https://pluginshub.pmpksamy.com/nextcloud/domain-login-branding/)**
+
+**Topics:** `nextcloud` · `nextcloud-app` · `theming` · `branding` · `login-page` · `self-hosted`
+
 ![VRJ Crown V2 desktop mockup](https://raw.githubusercontent.com/iampmpksamy/NextCloud_Domain_Login_Branding/main/docs/images/vrj-crown-v2-desktop.png)
 
 ## Start Here
@@ -31,6 +42,7 @@ This app applies branding only to explicitly enabled exact trusted hostnames. Un
 ## Project Links
 
 - [GitHub repository](https://github.com/iampmpksamy/NextCloud_Domain_Login_Branding)
+- [Plugins Hub record](https://pluginshub.pmpksamy.com/nextcloud/domain-login-branding/)
 - [Installation guide](Installation)
 - [Upgrade and rollback](Upgrade-and-Rollback)
 - [GitHub Issues](https://github.com/iampmpksamy/NextCloud_Domain_Login_Branding/issues)
